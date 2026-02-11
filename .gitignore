@@ -36,7 +36,6 @@ chroma-data/
 *.sqlite3
 
 # Data files
-extracted_data.json
 embedded_data.json
 *.docx
 
